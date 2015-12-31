@@ -2,6 +2,8 @@ Welcome to the loadflex wiki! There's not much here now, but we'll add informati
 
 ## Corrections and clarifications to Appling, Leon, & McDowell (2015):
 
+* In the equation on page 10, sigma_p should be squared.
+
 * On page 10, we wrote: "the residual-corrected predictions are either
 retransformed with the same method as for
 linear regressions if the residuals correction is
