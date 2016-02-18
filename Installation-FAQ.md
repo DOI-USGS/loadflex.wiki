@@ -1,4 +1,4 @@
-All Macs users?: You might need to specify type="source" in your call to install.packages. Like this:
+Macs users: You might need to specify type="source" in your call to install.packages. Like this:
 ```{r}
 install.packages(c("smwrData", "smwrBase", "smwrGraphs", "smwrStats", 
 "smwrQW", "rloadest"), repos=c("http://owi.usgs.gov/R", 
