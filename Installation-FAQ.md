@@ -1,3 +1,13 @@
+### Update May 2020: Source install on Mojave
+1. Install `gfortran` 6.1 binary dmg from https://github.com/fxcoudert/gfortran-for-macOS/releases 
+2. Add two symlinks to make it visible.  Note that if you already have a gcc/gfortran installed (hopefully a more modern version), these symlinks may affect it.  
+```
+ cd /usr/local/lib
+ ln -sv /usr/local/gfortran/lib/libgfortran.3.dylib libgfortran.3.dylib
+ ln -sv /usr/local/gfortran/lib/libquadmath.0.dylib libquadmath.0.dylib
+```
+After this you should be able to install from source as usual, following the commands below.  
+
 Macs users: You might need to specify type="source" in your call to install.packages. Like this:
 ```{r}
 install.packages(c("smwrData", "smwrBase", "smwrGraphs", "smwrStats", 
