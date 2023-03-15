@@ -14,7 +14,6 @@ install.packages(c("smwrData", "smwrBase", "smwrGraphs", "smwrStats",
 "smwrQW", "rloadest"), repos=c("http://owi.usgs.gov/R", 
 "http://cran.us.r-project.org"), dependencies=TRUE, type="source")
 ```
-Please email us with feedback on how this works for you - we don't use Macs and want to be sure that you and other Mac users are having success with this installation.
 
 Macs running OS X: You need gfortran-4.8 to install smwrStats (a dependency of rloadest and therefore loadflex). Other users have discovered that this is not properly installed/linked for them. A solution that has worked is to run these lines from the terminal:
 ```{bash}
